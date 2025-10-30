@@ -1,0 +1,46 @@
+/* src/index.css */
+
+/* Hapus atau ganti konten index.css default dengan yang ini: */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  background-color: #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+input[type="text"], select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+h1, h2, h3, h4 {
+  color: #333;
+}
+
+hr {
+    margin: 30px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+}
